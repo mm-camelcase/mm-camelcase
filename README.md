@@ -31,4 +31,4 @@ I design and build resilient, high-performance systems at scale. My focus is Jav
 ### Portfolio
 Check out my site: [camelcase.club](https://www.camelcase.club)
 
-> Available for short-term and long-term Java contracts in Ireland or remote.
+> Open to contract or permanent roles.
