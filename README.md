@@ -1,34 +1,13 @@
-
-
-<!--
-**mm-camelcase/mm-camelcase** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
 # Mark Mitchell
 
-Principal Engineer | Senior Software Engineer | Cloud DevOps | Dublin-based Contractor
+**Platform & AI Engineer.** I build the platforms that let AI agents do real engineering work safely.
 
-I design and build resilient, high-performance systems at scale. My focus is Java (Spring Boot), AWS, Kubernetes, and automation via Terraform & CI/CD.
+25 years of Java and Spring. AWS and Kubernetes platform work. Security and compliance.
+I run coding agents as a team, with limits, independent review and human sign-off on anything risky.
 
-<!--
-### Key Projects
-- [Optimised Java](https://github.com/mm-camelcase/optimised-java): GraalVM + Spring Boot optimisations
-- [GPU Cost Optimisation](https://github.com/mm-camelcase/gpu-cost-optimisation): MPS/MIG on Spot Instances via EKS
-- [Task API Demo](https://github.com/mm-camelcase/task-api-demo): REST + GraphQL API with Swagger and token auth
--->
+## More
 
-### Portfolio
-Check out my site: [camelcase.club](https://www.camelcase.club)
+- Portfolio, with a chat agent you can ask about my work: [camelcase.club](https://camelcase.club)
+- CV: [HTML](https://camelcase.club/resume/resume.html), [PDF](https://camelcase.club/resume/resume.pdf), [Markdown](https://camelcase.club/resume/resume.md)
 
-> Open to contract or permanent roles.
+Open to contract or permanent roles.
