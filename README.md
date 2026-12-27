@@ -18,5 +18,3 @@ I run coding agents as a team, with limits, independent review and human sign-of
 
 - Portfolio, with a chat agent you can ask about my work: [camelcase.club](https://camelcase.club)
 - CV: [HTML](https://camelcase.club/resume/resume.html), [PDF](https://camelcase.club/resume/resume.pdf), [Markdown](https://camelcase.club/resume/resume.md)
-
-Open to contract or permanent roles.
